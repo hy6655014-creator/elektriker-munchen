@@ -1,1 +1,2 @@
-# elektriker-munchen
+<p><strong>Elektriker München Sendling</strong> bietet professionelle Lösungen für Elektroinstallationen, Reparaturen und Wartungsarbeiten in privaten, gewerblichen und industriellen Objekten. Ob Installation von Steckdosen und Beleuchtung, Fehlersuche</p>
+<p><a class="in-cell-link" href="https://www.magcloud.com/user/feuerloscherwartung" target="_blank">https://www.magcloud.com/user/feuerloscherwartung</a></p>
